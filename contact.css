@@ -1,0 +1,46 @@
+  body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #0d0d0d, #222);
+        color: white;
+        padding: 20px;
+        margin: 0;
+    }
+    .contact-container {
+        max-width: 600px;
+        margin: auto;
+        background: rgba(0, 0, 0, 0.85);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #ff3333;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 5px;
+        background: #333;
+        color: white;
+        resize: none;
+    }
+    input:focus, textarea:focus {
+        outline: 2px solid #ff3333;
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #ff3333;
+        border: none;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    button:hover {
+        background: #cc0000;
+    }
